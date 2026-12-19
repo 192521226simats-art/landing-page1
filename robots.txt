@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /data/
+Disallow: /lib/
+
+Sitemap: https://the-four-i-portfolio.vercel.app/sitemap.xml
