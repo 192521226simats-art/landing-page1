@@ -83,12 +83,10 @@ body {
   color: var(--text-primary);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
   overflow-x: clip;
   max-width: 100%;
   position: relative;
 }
-
 /* Subtle architectural noise film grain */
 body::before {
   content: "";
